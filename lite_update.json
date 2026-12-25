@@ -1,7 +1,7 @@
 {
-  "version": "1.1.1",
-  "url": "https://github.com/sleep1233-1stPS/UmaEasyPlay-Release/releases/download/lite-v1.1.1/UmaEasyPlay_Lite_Setup_1.1.1.exe",
-  "sha256": "31763dcc4c4c0129dcf9807b7919fadb30aac3c52a11b1162ea2a4f8e40edb1a",
-  "size": 175093741,
-  "changelog": "## UmaEasyPlay Lite v1.1.1\n\n### 새로 바뀐 것\n- **예전 자료 가져오기**: 정보 창의 [예전 자료 가져오기]에서 예전 라이트 폴더를 고르면 스크린샷, 영상, GIF, 팬수 기록, 설정을 한 번에 옮겨요. 예전 폴더는 그대로 남고, 같은 이름의 파일은 덮어쓰지 않아요.\n  - 가로 캡처 영역은 가져오지 않아요. 이번 버전의 새 기본값을 써요. 직접 맞춰 쓰던 분은 다시 맞춰 주세요.\n- **업데이트 확인 방식 변경**: 새 버전 정보를 배포 페이지에서 직접 읽어요.\n\n### 업데이트 방법\n- 1.1.0 을 쓰는 분은 정보 창의 업데이트 버튼으로 바로 올릴 수 있어요. 설정과 자료는 그대로 남아요.\n- 처음 쓰는 분은 `UmaEasyPlay_Lite_Setup_1.1.1.exe` 를 받아 설치하면 돼요."
+  "version": "1.1.2",
+  "url": "https://github.com/sleep1233-1stPS/UmaEasyPlay-Release/releases/download/lite-v1.1.2/UmaEasyPlay_Lite_Setup_1.1.2.exe",
+  "sha256": "0a0ab114ca9037660b87ee9b5cdd210fd965f562b3d8ba4d13c9aa4e0ee1d68b",
+  "size": 175134429,
+  "changelog": "## UmaEasyPlay Lite v1.1.2\n\n### 새로 바뀐 것\n- **창 고정**: [시작]을 누르면 게임 창을 화면 배율 크기로 맞추고, [정지]를 누를 때까지 크기가 바뀌지 않게 고정해요. 원하지 않으면 [창 고정] 체크를 끄면 돼요.\n- **캡처 배율**: 캡처, 병합, 녹화, GIF 때만 쓸 창 크기를 따로 고를 수 있어요. 화면 배율과 다르게 두면 찍을 때만 창 크기를 바꾸고, 끝나면 원래대로 돌려요. 기본값은 '화면과 같게'이고, 이때는 창 크기를 바꾸지 않아요.\n- **프리셋 안내**: 고른 배율이 모니터보다 크면 이유를 알려 줘요.\n- 'Scale' 이름을 '화면 배율'로 바꿨어요.\n\n### 알아 두세요\n- 창 고정과 캡처 배율은 PC 게임(umamusume.exe)에서만 동작해요. LD플레이어는 전과 같아요.\n\n### 업데이트 방법\n- 1.1.0 이나 1.1.1 을 쓰는 분은 정보 창의 업데이트 버튼으로 바로 올릴 수 있어요. 설정과 자료는 그대로 남아요.\n- 처음 쓰는 분은 `UmaEasyPlay_Lite_Setup_1.1.2.exe` 를 받아 설치하면 돼요."
 }
